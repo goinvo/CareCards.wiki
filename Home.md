@@ -1,7 +1,7 @@
 Upcoming Health Axioms cards:
 
-1. **Donate your data to science** (art complete, https://www.flickr.com/photos/juhansonin/13891241732/)
-1. **Know your care team** (art + text complete, https://www.flickr.com/photos/juhansonin/14540537960/)
+1. **Donate your Data to Ccience** (art complete, https://www.flickr.com/photos/juhansonin/13891241732/)
+1. **Know Your Care Team** (art + text complete, https://www.flickr.com/photos/juhansonin/14540537960/)
 1. **Avoid Sunburns** (art complete, https://www.flickr.com/photos/juhansonin/14083816513/)
 1. **Food is Medicine** (art complete, https://www.flickr.com/photos/juhansonin/14406031184/)
 1. **Meet your Eats** (draft art, https://www.flickr.com/photos/juhansonin/13445887414/)
@@ -9,3 +9,17 @@ Upcoming Health Axioms cards:
 1. **Get a Pet** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Get Your Shots**
 1. **Bedtime with Kids**
+
+
+# Know Your Care Team (text)
+You have more than a primary doctor. There’s a team of people -- nurse practitioners, specialists, dieticians, and even hospitalists -- who occupy themselves around your care.
+
+As patient, you are the most important member of the team: captain. Be active.
+Understand the role of the different team members.
+Know your health goals and convey them to the team.
+Share complete information about your health, medications, and behaviors.
+Ask questions to understand recommendations and treatments. 
+
+If you have a chronic condition or impairment, the size and diversity of your team may increase. Find out: how will the different members interact?
+
+Clear communication and engagement with your care team will give you a sense of control over your health and your life.
