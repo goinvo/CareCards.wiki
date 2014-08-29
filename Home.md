@@ -1,6 +1,6 @@
 Upcoming Health Axioms cards:
 
-1. **Donate your Data to Ccience** (art complete, https://www.flickr.com/photos/juhansonin/13891241732/)
+1. **Donate your Data to Science** (art complete, https://www.flickr.com/photos/juhansonin/13891241732/)
 1. **Know Your Care Team** (art + text complete, https://www.flickr.com/photos/juhansonin/14540537960/)
 1. **Avoid Sunburns** (art complete, https://www.flickr.com/photos/juhansonin/14083816513/)
 1. **Food is Medicine** (art complete, https://www.flickr.com/photos/juhansonin/14406031184/)
@@ -11,7 +11,7 @@ Upcoming Health Axioms cards:
 1. **Bedtime with Kids**
 
 
-# Know Your Care Team (text)
+# Know Your Care Team
 You have more than a primary doctor. There’s a team of people -- nurse practitioners, specialists, dieticians, and even hospitalists -- who occupy themselves around your care.
 
 As patient, you are the most important member of the team: captain. Be active.
