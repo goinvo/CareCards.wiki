@@ -8,6 +8,7 @@ Upcoming Health Axioms cards:
 1. **Smile** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Get a Pet** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Get Your Shots**
+1. **Wipe from Front to Back**
 1. **Bedtime with Kids**
 
 
