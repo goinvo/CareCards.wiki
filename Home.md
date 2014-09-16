@@ -15,7 +15,10 @@ Upcoming Health Axioms cards:
 1. **Get a Pet** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Bedtime with Kids**
 
+
+
 Other topics:
+
 1. Engage Your Colleagues (Online support communities like Smart Patients)
 1. Supporting Care Transitions
 1. Telemedicine, or alternative inter visit communication techniques 
