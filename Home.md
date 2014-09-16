@@ -12,7 +12,7 @@ Upcoming Health Axioms cards:
 1. **Cover Your Cough**
 1. **Wipe from Front to Back**
 1. **Get Your Vaccinations**
-1. **Get a Pet** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
+1. **Pick a Pet** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Bedtime with Kids**
 
 
