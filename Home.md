@@ -7,12 +7,11 @@ Upcoming Health Axioms cards:
 1. **Meet your Eats** (vector art complete, https://www.flickr.com/photos/juhansonin/13445887414/)
 1. **Smile** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Eat Less Meat**
-1. **Get Your Shots**
+1. **Get Your Shots** (Get Your Vaccinations)
 1. **Slow Down** (And don't feel guilty about it)
 1. **Ask Questions**
 1. **Cover Your Cough**
 1. **Wipe from Front to Back**
-1. **Get Your Vaccinations**
 1. **Pick a Pet** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Bedtime with Kids**
 
