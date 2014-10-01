@@ -18,6 +18,7 @@ Upcoming Health Axioms cards:
 
 
 Other topics:
+
 1. Ebola/Contagion Plans
 1. Engage Your Colleagues (Online support communities like Smart Patients)
 1. Supporting Care Transitions
