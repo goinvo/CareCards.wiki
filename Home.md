@@ -8,6 +8,7 @@ Upcoming Health Axioms cards:
 1. **Smile** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Eat Less Meat**
 1. **Get Your Shots**
+1. **Slow Down** (And don't feel guilty about it)
 1. **Ask Questions**
 1. **Cover Your Cough**
 1. **Wipe from Front to Back**
