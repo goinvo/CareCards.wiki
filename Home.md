@@ -6,13 +6,13 @@ Upcoming Health Axioms v2 cards:
 1. **Food is Medicine** (vector art complete, https://www.flickr.com/photos/juhansonin/14406031184/)
 1. **Meet your Eats** (vector art complete, https://www.flickr.com/photos/juhansonin/13445887414/)
 1. **Smile** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
-1. **Eat Less Meat**
 1. **Get Your Flu Shot**
 1. **Vaccinate Your Child**
 
 .... v3 ....
 
 1. **Slow Down** (And don't feel guilty about it)
+1. **Eat Less Meat**
 1. **Ask Questions**
 1. **Cover Your Cough**
 1. **Wipe from Front to Back**
