@@ -5,9 +5,9 @@ Upcoming Health Axioms v2 cards:
 1. **Avoid Sunburns** (vector art complete, https://www.flickr.com/photos/juhansonin/14083816513/)
 1. **Food is Medicine** (vector art complete, https://www.flickr.com/photos/juhansonin/14406031184/)
 1. **Meet your Eats** (vector art complete, https://www.flickr.com/photos/juhansonin/13445887414/)
-1. **Smile** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Get Your Flu Shot** (vector art complete, https://www.flickr.com/photos/juhansonin/15666378702/)
 1. **Vaccinate Your Child** (vector art complete, https://www.flickr.com/photos/juhansonin/15776667672/)
+1. **Smile** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 
 .... v3 ....
 
