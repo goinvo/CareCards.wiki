@@ -8,7 +8,8 @@ Upcoming Health Axioms v2 cards:
 1. **Get Your Flu Shot** (vector art complete, https://www.flickr.com/photos/juhansonin/15666378702/)
 1. **Vaccinate Your Child** (vector art complete, https://www.flickr.com/photos/juhansonin/15776667672/)
 1. **Smile** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
-1. **Healthcare is a Human Right** 
+1. **Healthcare is a Human Right**
+1. **Sit Less** 
 
 .... v3 ....
 
