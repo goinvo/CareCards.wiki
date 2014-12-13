@@ -46,3 +46,10 @@ Ask questions to understand recommendations and treatments.
 If you have a chronic condition or impairment, the size and diversity of your team may increase. Find out: how will the different members interact?
 
 Clear communication and engagement with your care team will give you a sense of control over your health and your life.
+
+### Plan Your Death
+* http://getyourshittogether.org/
+* https://www.everplans.com/introducing-everplans?utm_medium=cpc&utm_source=google&utm_content=44052889729&utm_term=%2Bdeath%20%2Bplanning
+* http://www.npr.org/blogs/money/2014/03/05/286126451/living-wills-are-the-talk-of-the-town-in-la-crosse-wis
+* http://mobile.nytimes.com/2014/05/15/business/retirementspecial/proper-death-planning-is-a-final-gift-to-loved-ones.html?referrer=&_r=0
+* http://www.wisebread.com/six-great-tech-tools-for-planning-your-own-death-0
