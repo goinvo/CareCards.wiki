@@ -10,6 +10,7 @@ Upcoming Health Axioms v2 cards:
 1. **Smile** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Healthcare is a Human Right**
 1. **Sit Less** 
+1. **Plan Your Death** 
 
 .... v3 ....
 
