@@ -29,6 +29,7 @@ Other topics:
 
 1. Ebola/Contagion Plans
 1. Engage Your Colleagues (Online support communities like Smart Patients)
+1. Elder care w/Pneumonia, Shingles, Living alone
 1. Supporting Care Transitions
 1. Telemedicine, or alternative inter visit communication techniques 
 
