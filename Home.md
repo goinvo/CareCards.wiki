@@ -11,11 +11,11 @@ Upcoming Health Axioms v2 cards:
 1. **Healthcare is a Human Right**
 1. **Sit Less** 
 1. **Plan Your Death** 
+1. **Skip the Salt**
+1. **Slow Down** (And don't feel guilty about it)
 
 .... v3 ....
 
-1. **Skip the Salt**
-1. **Slow Down** (And don't feel guilty about it)
 1. **Eat Less Meat**
 1. **Ask Questions**
 1. **Cover Your Cough**
