@@ -55,3 +55,6 @@ Clear communication and engagement with your care team will give you a sense of 
 * http://www.npr.org/blogs/money/2014/03/05/286126451/living-wills-are-the-talk-of-the-town-in-la-crosse-wis
 * http://mobile.nytimes.com/2014/05/15/business/retirementspecial/proper-death-planning-is-a-final-gift-to-loved-ones.html?referrer=&_r=0
 * http://www.wisebread.com/six-great-tech-tools-for-planning-your-own-death-0
+
+### Sit Less
+* http://www.healthtalk.umn.edu/2014/12/22/u-m-study-finds-sit-stand-workstations-help-improve-blood-pressure-reduce-cardiometabolic-risk/
