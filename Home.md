@@ -9,9 +9,9 @@ Upcoming Health Axioms v2 cards:
 1. **Vaccinate Your Child** (vector art complete, https://www.flickr.com/photos/juhansonin/15776667672/)
 1. **Smile** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
 1. **Healthcare is a Human Right** (vector art complete)
-1. **Skip the Salt**
-1. **Slow Down** (And don't feel guilty about it)
-1. **Sit Less** 
+1. **Skip the Salt** (sketch complete)
+1. **Slow Down** (sketch complete)
+1. **Sit Less** (sketch complete)
 
 .... v3 ....
 
