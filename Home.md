@@ -59,3 +59,5 @@ Clear communication and engagement with your care team will give you a sense of 
 
 ### Sit Less
 * http://www.healthtalk.umn.edu/2014/12/22/u-m-study-finds-sit-stand-workstations-help-improve-blood-pressure-reduce-cardiometabolic-risk/
+* http://www.medicalnewstoday.com/articles/288042.php
+* http://m.bbc.com/news/health-30812439
