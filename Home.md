@@ -16,6 +16,7 @@ Upcoming Health Axioms v2 cards:
 .... v3 ....
 
 1. **Wipe from Front to Back**
+1. **Share Decisions**
 1. **Eat Less Meat**
 1. **Ask Questions**
 1. **Cover Your Cough**
@@ -61,3 +62,8 @@ Clear communication and engagement with your care team will give you a sense of 
 * http://www.healthtalk.umn.edu/2014/12/22/u-m-study-finds-sit-stand-workstations-help-improve-blood-pressure-reduce-cardiometabolic-risk/
 * http://www.medicalnewstoday.com/articles/288042.php
 * http://m.bbc.com/news/health-30812439
+
+### Share Decisions
+Should all major medical decisions be a SHARED DECISION?
+...shared between the patient and a clinician? 
+Could there be multiple clinicians on the careplan agreement?
