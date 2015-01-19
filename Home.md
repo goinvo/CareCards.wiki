@@ -62,6 +62,7 @@ Clear communication and engagement with your care team will give you a sense of 
 * http://www.healthtalk.umn.edu/2014/12/22/u-m-study-finds-sit-stand-workstations-help-improve-blood-pressure-reduce-cardiometabolic-risk/
 * http://www.medicalnewstoday.com/articles/288042.php
 * http://m.bbc.com/news/health-30812439
+http://www.medpagetoday.com/PrimaryCare/ExerciseFitness/49613
 
 ### Share Decisions
 Should all major medical decisions be a SHARED DECISION?
