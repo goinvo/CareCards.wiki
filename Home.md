@@ -1,18 +1,29 @@
 Upcoming Health Axioms v2 cards:
 
 1. **Donate your Data to Science**
- - vector art complete, https://www.flickr.com/photos/juhansonin/13891241732/)
-1. **Know Your Care Team** (vector art + text complete, https://www.flickr.com/photos/juhansonin/14540537960/)
-1. **Avoid Sunburns** (vector art complete, https://www.flickr.com/photos/juhansonin/14083816513/)
-1. **Food is Medicine** (vector art complete, https://www.flickr.com/photos/juhansonin/14406031184/)
-1. **Meet your Eats** (vector art complete, https://www.flickr.com/photos/juhansonin/13445887414/)
-1. **Get Your Flu Shot** (vector art complete, https://www.flickr.com/photos/juhansonin/15666378702/)
-1. **Vaccinate Your Child** (vector art complete, https://www.flickr.com/photos/juhansonin/15776667672/)
-1. **Smile** (vector art complete, https://www.flickr.com/photos/juhansonin/13335169294/)
-1. **Healthcare is a Human Right** (vector art complete, https://www.flickr.com/photos/juhansonin/16100751937/)
-1. **Sit Less** (vector art complete, https://www.flickr.com/photos/juhansonin/16106281210/in/photostream/)
-1. **Skip the Salt** (vector art complete)
-1. **Slow Down** (vector art complete: https://www.flickr.com/photos/juhansonin/16155448320/)
+ - vector art + text complete, https://www.flickr.com/photos/juhansonin/13891241732/
+1. **Know Your Care Team**
+ - vector art + text complete, https://www.flickr.com/photos/juhansonin/14540537960/
+1. **Avoid Sunburns**
+ - vector art complete, https://www.flickr.com/photos/juhansonin/14083816513/
+1. **Food is Medicine**
+ - vector art complete, https://www.flickr.com/photos/juhansonin/14406031184/
+1. **Meet your Eats**
+ - vector art complete, https://www.flickr.com/photos/juhansonin/13445887414/
+1. **Get Your Flu Shot**
+ - vector art complete, https://www.flickr.com/photos/juhansonin/15666378702/
+1. **Vaccinate Your Child**
+ - vector art complete, https://www.flickr.com/photos/juhansonin/15776667672/
+1. **Smile**
+ - vector art complete, https://www.flickr.com/photos/juhansonin/13335169294/
+1. **Healthcare is a Human Right**
+ - vector art complete, https://www.flickr.com/photos/juhansonin/16100751937/
+1. **Sit Less**
+ - vector art complete, https://www.flickr.com/photos/juhansonin/16106281210/in/photostream/
+1. **Skip the Salt**
+ - vector art complete
+1. **Slow Down**
+ - vector art complete: https://www.flickr.com/photos/juhansonin/16155448320/
 
 .... v3 ....
 
