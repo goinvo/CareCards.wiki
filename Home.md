@@ -69,6 +69,63 @@ Sources:
 * http://humanfoodproject.com/americangut/ -- cool, you can participate!!
 * http://microbio.me/AmericanGut/static/img/mod1_main.pdf
 
+### Avoid Sunburns
+
+Your skin is the body's largest organ.  It protects us, helps regulate body temperature, and permits senstation. Skin needs care through our lives, especially protection from the sun and ultraviolet (UV) radiation.
+
+Sun's effects on the skin -- wrinkles, freckling, and especially skin cancers -- can be significantly lessened or prevented. Follow the ABC method, even on overcast days, when 40% of UV rays still get through clouds.
+
+**A** is for avoiding the sun exposure at mid-day (10am to 4pm) when it's most intense. Play in the shade or enjoy the pool or beach under an umbrella.
+
+**B** is for blocking the damaging UV rays by applying sunscreen with a sun protection factor (SPF) of 15 or higher for adults and 30 or higher for children. Reapply frequently.
+
+**C** is for covering up with clothing, brimmed hats, and sunglasses with UV protection when heading outdoors for longer periods of recreation, exercise, and work.
+
+And tanning -- whether in the sun or at a salon -- damages the skin over time, even if you wear sunscreen. The temporary "glow" of a tan masks the cumulative, long-term effects of UV exposure.
+
+Protect the health of your skin every day of the year: avoid, block, and cover up.
+
+
+Sources: 
+* http://www.skincancer.org/prevention/sun-protection/sunscreen/sunscreens-explained
+* http://www.webmd.com/skin-problems-and-treatments/tc/sunburn-prevention
+* http://www.webmd.com/skin-problems-and-treatments/picture-of-the-skin
+* http://www.skincancer.org/healthy-lifestyle/tanning
+
+### Food is Medicine
+
+"Let food be thy medicine and medicine thy food." Hippocrates, a physician in Classical Greece, recommended this in 431 BC.
+
+Physicians and nutritionists today are returning to his wisdom. While a medication or nutritional supplement typically isolates only a few beneficial chemicals, whole foods may contain thousands of phytonutrients that can enhance well being and illness resistance.
+
+The food-as-medicine principles are worth studying and discussing with your doctor. Start here:
+
+Eat the rainbow, or a meal with a large variety of color, to insure diverse nutrients including antioxidants.
+
+Know how to combine foods -- like apples with blueberries, or carrots with avocado -- to increase the body's ability to absorb nutrients.
+
+Reduce sugar consumption, whether in processed or "natural" foods, juices, or beverages, to reduce triglycerides, blood pressure, and the body's storage of fat.
+
+Lower your dependence on meat, stick to lean cuts, and cook with methods, like broiling and poaching, that produce fewer carcinogens than high-flame methods.
+
+Seek nutrition counseling for your body's particular needs to perform as an athlete, heal after an injury or acute illness, or improve health with chronic conditions like diabetes, asthma, and allergies.
+
+Finally, address malnutrition in your community and help overcome hunger. For some families, getting access to enough food and the right food can be a major health boost.
+
+
+Sources: 
+* http://www.huffingtonpost.com/maria-rodale/food-as-medicine-how-one-_b_5637961.html
+in China -- phytonutrients
+* http://drhyman.com/blog/2011/10/14/eat-your-medicine-food-as-pharmacology/#close
+interesting, in Oregon
+* http://foodasmedicineinstitute.com/our-story/
+four basic principles from Hippocrates Inst.
+* http://articles.mercola.com/sites/articles/archive/2013/12/01/food-medicine-hippocrates-health-institute.aspx
+on hunger and malnutrition
+* http://www.bidmc.org/Centers-and-Departments/Departments/Surgery/Committee-on-Social-Responsibility/Food-is-Medicine.aspx
+this one, very good
+* http://www.hopkinsmedicine.org/hmn/w10/feature2.cfm
+
 
 ### Plan Your Death
 * http://getyourshittogether.org/
