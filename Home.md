@@ -13,6 +13,16 @@ Upcoming Health Axioms cards (v2 of the deck on Kickstarter by Feb.2014):
 1. **Skip the Salt**
 1. **Slow Down**
 
+Additional care cards for Hallmark Clinic:
+* Know Your Self-Care Plan
+* Know Your Diabetes Plan
+* Manage Your Blood Pressure
+* Control Your Cholesterol
+* Drink Less
+* Check Your Blood Pressure
+* Check Your Blood Sugar
+* Manage Your Weight
+
 Future card concepts include:
 
 1. **Wipe from Front to Back**
