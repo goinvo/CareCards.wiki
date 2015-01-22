@@ -1,13 +1,9 @@
 Upcoming Health Axioms v2 cards:
 
 1. **Donate your Data to Science**
- - vector art + text complete, https://www.flickr.com/photos/juhansonin/13891241732/
 1. **Know Your Care Team**
- - vector art + text complete, https://www.flickr.com/photos/juhansonin/14540537960/
 1. **Avoid Sunburns**
- - vector art complete, https://www.flickr.com/photos/juhansonin/14083816513/
 1. **Food is Medicine**
- - vector art complete, https://www.flickr.com/photos/juhansonin/14406031184/
 1. **Meet your Eats**
  - vector art complete, https://www.flickr.com/photos/juhansonin/13445887414/
 1. **Get Your Flu Shot**
@@ -52,7 +48,7 @@ Other topics:
 
 ### Know Your Care Team
 
-https://www.flickr.com/photos/juhansonin/13891241732/
+Illustration: https://www.flickr.com/photos/juhansonin/13891241732/
 
 You have more than a primary doctor. There’s a team of people -- nurse practitioners, specialists, dieticians, and even hospitalists -- who occupy themselves around your care.
 
@@ -67,6 +63,9 @@ If you have a chronic condition or impairment, the size and diversity of your te
 Clear communication and engagement with your care team will give you a sense of control over your health and your life.
 
 ### Donate Your Data To Science
+
+Illustration: https://www.flickr.com/photos/juhansonin/14540537960/
+
 Did you know that you can contribute to scientific and medical research by swiping just a few cells from your mouth, skin, and gut? It's a painless little gift with big impact potential.
 
 For insights into populations, scientists are collectively mapping the DNA (genetic code) and human microbiome (bacterial communities) from the bodies of thousands of living people to discover the origins of disease and health.
@@ -85,6 +84,8 @@ Sources:
 * http://microbio.me/AmericanGut/static/img/mod1_main.pdf
 
 ### Avoid Sunburns
+
+Illustration: https://www.flickr.com/photos/juhansonin/14083816513/
 
 Your skin is the body's largest organ.  It protects us, helps regulate body temperature, and permits senstation. Skin needs care through our lives, especially protection from the sun and ultraviolet (UV) radiation.
 
@@ -108,6 +109,8 @@ Sources:
 * http://www.skincancer.org/healthy-lifestyle/tanning
 
 ### Food is Medicine
+
+Illustration: https://www.flickr.com/photos/juhansonin/14406031184/
 
 "Let food be thy medicine and medicine thy food." Hippocrates, a physician in Classical Greece, recommended this in 431 BC.
 
