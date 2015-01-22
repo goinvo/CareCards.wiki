@@ -1,27 +1,19 @@
-Upcoming Health Axioms v2 cards:
+Upcoming Health Axioms cards (v2 of the deck on Kickstarter by Feb.2014):
 
 1. **Donate your Data to Science**
 1. **Know Your Care Team**
 1. **Avoid Sunburns**
 1. **Food is Medicine**
 1. **Meet your Eats**
- - vector art complete, https://www.flickr.com/photos/juhansonin/13445887414/
 1. **Get Your Flu Shot**
- - vector art complete, https://www.flickr.com/photos/juhansonin/15666378702/
 1. **Vaccinate Your Child**
- - vector art complete, https://www.flickr.com/photos/juhansonin/15776667672/
 1. **Smile**
- - vector art complete, https://www.flickr.com/photos/juhansonin/13335169294/
 1. **Healthcare is a Human Right**
- - vector art complete, https://www.flickr.com/photos/juhansonin/16100751937/
 1. **Sit Less**
- - vector art complete, https://www.flickr.com/photos/juhansonin/16106281210/in/photostream/
 1. **Skip the Salt**
- - vector art complete
 1. **Slow Down**
- - vector art complete: https://www.flickr.com/photos/juhansonin/16155448320/
 
-.... v3 ....
+Future card concepts include:
 
 1. **Wipe from Front to Back**
 1. **Share Decisions**
@@ -33,9 +25,7 @@ Upcoming Health Axioms v2 cards:
 1. **Bedtime with Kids**
 1. **Listen More**
 
-
-
-Other topics:
+and topics on:
 
 1. Ebola/Contagion Plans
 1. Engage Your Colleagues (Online support communities like Smart Patients)
@@ -141,6 +131,8 @@ Sources:
 
 ### Meet Your Eats
 
+Illustration: https://www.flickr.com/photos/juhansonin/13445887414/
+
 Food grown or produced locally -- from lettuce to eggs to bread -- are often fresher, with fewer chemicals applied for preservation or ripening, than foods produced far away or by large agrocompanies.
 
 Make it a practice to read labels and signage not just for nutrition data and price, but for the origin and producer of your food. In your favorite grocery store, encourage the store manager to offer even more foods produced in your region. Get your neighbors to do the same.
@@ -158,6 +150,8 @@ Sources:
 
 ### Get Your Flu Shot
 
+Illustration: https://www.flickr.com/photos/juhansonin/15666378702/
+
 Influenza (flu) is a highly contagious and serious respiratory disease that is caused by a virus and can lead to serious complications, like pneumonia. It's way more than a "bad cold."
 
 Everyone 6 months or older should get a flu vaccine -- whether shot or nasal spray -- at the start of every flu season.
@@ -168,11 +162,45 @@ While other health practices, such as frequent hand sanitizing, can help you les
 
 Getting vaccinated also protects your community, providing "herd immunity," or an effect where enough people have been vaccinated that there is little opportunity for a local outbreak. By getting a flu shot, you help infants and pregnant women, for example, who cannot be immunized.
 
+### Vaccinate Your Child
+
+Illustration: https://www.flickr.com/photos/juhansonin/15776667672/
+
 
 
 Sources: 
 * http://www.cdc.gov/features/flu/
 * http://www.vaccines.gov/basics/protection/
+
+### Smile More
+
+Illustration: https://www.flickr.com/photos/juhansonin/13335169294/
+
+
+### Healthcare is a Human Right
+
+Illustration: https://www.flickr.com/photos/juhansonin/16100751937/
+
+### Sit Less
+
+Illustration: https://www.flickr.com/photos/juhansonin/16106281210/in/photostream/
+
+* http://www.healthtalk.umn.edu/2014/12/22/u-m-study-finds-sit-stand-workstations-help-improve-blood-pressure-reduce-cardiometabolic-risk/
+* http://www.medicalnewstoday.com/articles/288042.php
+* http://m.bbc.com/news/health-30812439
+http://www.medpagetoday.com/PrimaryCare/ExerciseFitness/49613
+
+### Skip the Salt
+
+Illustration: 
+
+
+### Slow Down
+
+Illustration: https://www.flickr.com/photos/juhansonin/16155448320/
+
+
+***
 
 
 ### Plan Your Death
@@ -181,12 +209,6 @@ Sources:
 * http://www.npr.org/blogs/money/2014/03/05/286126451/living-wills-are-the-talk-of-the-town-in-la-crosse-wis
 * http://mobile.nytimes.com/2014/05/15/business/retirementspecial/proper-death-planning-is-a-final-gift-to-loved-ones.html?referrer=&_r=0
 * http://www.wisebread.com/six-great-tech-tools-for-planning-your-own-death-0
-
-### Sit Less
-* http://www.healthtalk.umn.edu/2014/12/22/u-m-study-finds-sit-stand-workstations-help-improve-blood-pressure-reduce-cardiometabolic-risk/
-* http://www.medicalnewstoday.com/articles/288042.php
-* http://m.bbc.com/news/health-30812439
-http://www.medpagetoday.com/PrimaryCare/ExerciseFitness/49613
 
 ### Share Decisions
 Should all major medical decisions be a SHARED DECISION?
