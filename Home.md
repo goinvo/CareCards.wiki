@@ -51,6 +51,25 @@ If you have a chronic condition or impairment, the size and diversity of your te
 
 Clear communication and engagement with your care team will give you a sense of control over your health and your life.
 
+### Donate Your Data To Science
+Did you know that you can contribute to scientific and medical research by swiping just a few cells from your mouth, skin, and gut? It's a painless little gift with big impact potential.
+
+For insights into populations, scientists are collectively mapping the DNA (genetic code) and human microbiome (bacterial communities) from the bodies of thousands of living people to discover the origins of disease and health.
+
+If you share your biological data from your saliva, skin, mucus, and, er, solid waste, it will be pooled with data from other human donors
+
+To find a way to participate, contact the clinical trials and research program at your nearest hospital or search online for "human genome" or "microbiome" and "research."
+
+Science, medicine, and the future of humanity will benefit. Your individual privacy will not be compromised. Give a few cells: it doesn't hurt.
+
+Sources: 
+* http://resilienceproject.me
+* http://www.nytimes.com/2012/06/14/health/human-microbiome-project-decodes-our-100-trillion-good-bacteria.html?pagewanted=all&_r=0
+* http://commonfund.nih.gov/hmp/index
+* http://humanfoodproject.com/americangut/ -- cool, you can participate!!
+* http://microbio.me/AmericanGut/static/img/mod1_main.pdf
+
+
 ### Plan Your Death
 * http://getyourshittogether.org/
 * https://www.everplans.com/introducing-everplans?utm_medium=cpc&utm_source=google&utm_content=44052889729&utm_term=%2Bdeath%20%2Bplanning
