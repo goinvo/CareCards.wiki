@@ -51,6 +51,7 @@ Other topics:
 
 
 ### Know Your Care Team
+https://www.flickr.com/photos/juhansonin/13891241732/
 You have more than a primary doctor. There’s a team of people -- nurse practitioners, specialists, dieticians, and even hospitalists -- who occupy themselves around your care.
 
 As patient, you are the most important member of the team: captain. Be active.
