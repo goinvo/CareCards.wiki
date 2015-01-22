@@ -1,7 +1,7 @@
 Upcoming Health Axioms v2 cards:
 
 1. **Donate your Data to Science**
-* vector art complete, https://www.flickr.com/photos/juhansonin/13891241732/)
+ - vector art complete, https://www.flickr.com/photos/juhansonin/13891241732/)
 1. **Know Your Care Team** (vector art + text complete, https://www.flickr.com/photos/juhansonin/14540537960/)
 1. **Avoid Sunburns** (vector art complete, https://www.flickr.com/photos/juhansonin/14083816513/)
 1. **Food is Medicine** (vector art complete, https://www.flickr.com/photos/juhansonin/14406031184/)
