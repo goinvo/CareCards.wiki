@@ -115,16 +115,46 @@ Finally, address malnutrition in your community and help overcome hunger. For so
 
 Sources: 
 * http://www.huffingtonpost.com/maria-rodale/food-as-medicine-how-one-_b_5637961.html
-in China -- phytonutrients
-* http://drhyman.com/blog/2011/10/14/eat-your-medicine-food-as-pharmacology/#close
-interesting, in Oregon
-* http://foodasmedicineinstitute.com/our-story/
-four basic principles from Hippocrates Inst.
-* http://articles.mercola.com/sites/articles/archive/2013/12/01/food-medicine-hippocrates-health-institute.aspx
-on hunger and malnutrition
-* http://www.bidmc.org/Centers-and-Departments/Departments/Surgery/Committee-on-Social-Responsibility/Food-is-Medicine.aspx
-this one, very good
-* http://www.hopkinsmedicine.org/hmn/w10/feature2.cfm
+* in China -- phytonutrients: http://drhyman.com/blog/2011/10/14/eat-your-medicine-food-as-pharmacology/#close
+* interesting, in Oregon: http://foodasmedicineinstitute.com/our-story/
+* four basic principles from Hippocrates Inst: http://articles.mercola.com/sites/articles/archive/2013/12/01/food-medicine-hippocrates-health-institute.aspx
+* on hunger and malnutrition" http://www.bidmc.org/Centers-and-Departments/Departments/Surgery/Committee-on-Social-Responsibility/Food-is-Medicine.aspx
+* this one, very good: http://www.hopkinsmedicine.org/hmn/w10/feature2.cfm
+
+### Meet Your Eats
+
+Food grown or produced locally -- from lettuce to eggs to bread -- are often fresher, with fewer chemicals applied for preservation or ripening, than foods produced far away or by large agrocompanies.
+
+Make it a practice to read labels and signage not just for nutrition data and price, but for the origin and producer of your food. In your favorite grocery store, encourage the store manager to offer even more foods produced in your region. Get your neighbors to do the same.
+
+Seek out your local farmers' market, including ones that operate in winter, and do more than shop there: talk to farmers about their growing methods and about farming issues that concern them.
+
+Having a connection to the source of your food may induce you and your child to choose these nutritious foods again and again and even expand your exploration of regional specialties, whether vegetable, fruit, grain, fish, meat, or dairy.
+
+Your involvement in the local and regional food chain is also good for business, insuring that small farmers, producers, and markets flourish and continue to provide the foods you value.
+
+Sources: 
+* USDA's campaign to know your farmer -- http://www.usda.gov/wps/portal/usda/usdahome?contentidonly=true&contentid=KYF_Compass_The_What_and_Why_of_Local_Foods.html
+* FarmAid -- woo hoo -- http://www.farmaid.org/site/c.qlI5IhNVJsE/b.2723619/k.8F4E/Know_Your_Food.htm
+* Kind of interesting, but the audience is more for marketers, not consumers -- http://www.foodproductiondaily.com/Processing/Do-consumers-trust-your-food-products
+
+### Get Your Flu Shot
+
+Influenza (flu) is a highly contagious and serious respiratory disease that is caused by a virus and can lead to serious complications, like pneumonia. It's way more than a "bad cold."
+
+Everyone 6 months or older should get a flu vaccine -- whether shot or nasal spray -- at the start of every flu season.
+
+And, because flu viruses are constantly mutating or changing, and different flu viruses cause illneses each year, it's critical to get a flu vaccine annually. Scientists and public health researchers track the flu and select vaccines best matched to viruses in current circulation.
+
+While other health practices, such as frequent hand sanitizing, can help you lessen your exposure to the flu, the best way to avoid the flu is the current vaccine. It's not enough to have gotten one last year.
+
+Getting vaccinated also protects your community, providing "herd immunity," or an effect where enough people have been vaccinated that there is little opportunity for a local outbreak. By getting a flu shot, you help infants and pregnant women, for example, who cannot be immunized.
+
+
+
+Sources: 
+* http://www.cdc.gov/features/flu/
+* http://www.vaccines.gov/basics/protection/
 
 
 ### Plan Your Death
