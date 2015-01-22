@@ -25,15 +25,15 @@ Additional care cards for Hallmark Clinic:
 
 Future card concepts include:
 
-1. **Wipe from Front to Back**
-1. **Share Decisions**
-1. **Eat Less Meat**
-1. **Ask Questions**
-1. **Cover Your Cough**
-1. **Plan Your Death** 
-1. **Pick a Pet** (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
-1. **Bedtime with Kids**
-1. **Listen More**
+1. Wipe from Front to Back
+1. Share Decisions
+1. Eat Less Meat
+1. Ask Questions
+1. Cover Your Cough
+1. Plan Your Death
+1. Pick a Pet (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
+1. Bedtime with Kids
+1. Listen More
 
 and topics on:
 
