@@ -48,7 +48,7 @@ and topics on:
 
 ### Know Your Care Team
 
-Illustration: https://www.flickr.com/photos/juhansonin/13891241732/
+Illustration: https://www.flickr.com/photos/juhansonin/14540537960/
 
 You have more than a primary doctor. There’s a team of people -- nurse practitioners, specialists, dieticians, and even hospitalists -- who occupy themselves around your care.
 
@@ -64,7 +64,7 @@ Clear communication and engagement with your care team will give you a sense of 
 
 ### Donate Your Data To Science
 
-Illustration: https://www.flickr.com/photos/juhansonin/14540537960/
+Illustration: https://www.flickr.com/photos/juhansonin/13891241732/
 
 Did you know that you can contribute to scientific and medical research by swiping just a few cells from your mouth, skin, and gut? It's a painless little gift with big impact potential.
 
