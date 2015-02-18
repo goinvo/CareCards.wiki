@@ -176,20 +176,76 @@ Getting vaccinated also protects your community, providing "herd immunity," or a
 
 Illustration: https://www.flickr.com/photos/juhansonin/15776667672/
 
+Vaccines produce immunity from serious diseases. They are well designed and rigorously tested in scientific studies, and they protect the health of you, your child, and the community. 
+
+Follow the recommended schedule of vaccines, which starts for babies at 6 months old, and save your child from diseases that once injured or killed thousands of children. Polio, once the most feared disease in America, has been eliminated because of vaccines.
+
+Vaccines, especially injected ones, may cause some discomfort and even pain at the site. Your child may fuss and complain. This is normal and can be soothed.
+
+Discomfort from the vaccine is minimal compared to the pain, trauma, and even death that the disease itself could cause. Without the measles vaccine, one of the most effective available, your child has a 90% chance of contracting it from an infected person. 
+
+Talk to your trusted pediatrician or nurse practitioner and read valid information sources to understand vaccine technology and its place in human health.
+
+Keep your child on schedule for the series of vaccines recommended from birth through the teenage years.
 
 
 Sources: 
+* http://www.vaccines.gov/more_info/features/five-important-reasons-to-vaccinate-your-child.html
+* http://www.vaccines.gov/basics/index.html
+* http://www.health.ny.gov/prevention/immunization/vaccine_safety/harm.htm
+* http://www.aap.org/en-us/about-the-aap/aap-press-room/pages/American-Academy-of-Pediatrics-President-Urges-Parents-to-Vaccinate-Their-Children-Against-Measles.aspx
 * http://www.cdc.gov/features/flu/
 * http://www.vaccines.gov/basics/protection/
+
 
 ### Smile More
 
 Illustration: https://www.flickr.com/photos/juhansonin/13335169294/
 
+Charles Darwin, writing in 1872, suggested that “even the simulation of an emotion arouses it in our minds.” A century later, the facial feedback hypothesis asserted that muscle feedback from facial expressions helped regulate emotions. A change in the body’s expression of emotion might prompt genuine feeling.  
+
+Deliberately turning up the corners of your mouth -- smiling -- may ‘trick’ the mind and body into a better mood.
+
+A smile also draws people to you, which is good for social interactions.
+
+If tired or stressed, prompt yourself to smile. Your face will appear brighter and more refreshed, improving your appearance and approachability. Because of mirror neurons, people will likely repay your smile with their own, and in turn boost your mood.
+
+Even if you’re not in the mood, think “smile” and let it light up your face and trigger a moment of happiness, your own and others.
+
+
+Sources: 
+* http://blogs.webmd.com/all-ears/2012/10/the-health-benefits-of-smiling.html
+* http://longevity.about.com/od/lifelongbeauty/tp/smiling.htm
+* http://www.lifehack.org/articles/communication/7-benefits-smiling-and-laughing.html
+* http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2764988/
+* http://www.ncbi.nlm.nih.gov/pubmed/12899366
+* http://science.howstuffworks.com/life/smiling-happy1.htm
+* https://www.psychologytoday.com/blog/humor-sapiens/201104/the-long-lasting-effect-smile
+* http://positivepsychologynews.com/news/emiliya-zhivotovskaya/200809271036
 
 ### Healthcare is a Human Right
 
 Illustration: https://www.flickr.com/photos/juhansonin/16100751937/
+
+The health of our communities depends on the health of individual members. 
+
+The Universal Declaration of Human Rights, for all people and all nations, was proclaimed by the United Nations in 1948.  Included as a fundamental right is a standard living that supports the health and well-being of one’s self and family.
+
+World health leaders have asserted that governments must generate conditions in which every person can be as healthy as possible. The right to health does not mean a right to be healthy.
+
+Because of insufficient access to health care and medical resources, 150 million people annually suffer financial catastrophe, and 100 million people pushed below the poverty line, because of personal expenditures related to health.
+
+You can join workers’ campaigns, at your workplace or through a union, to advocate for universal healthcare. Politically, you can join a people’s movement, like one ongoing in Vermont, attend public forums, write letters to elected officials in your state, and vote for health care access.
+
+Even if your own health care needs are covered, look for opportunities to insure access to health care for all.
+
+
+Sources: 
+* http://www.amnestyusa.org/our-work/issues/poverty-and-human-rights/health-care-in-the-us
+* http://www.amnestyusa.org/research/human-rights-basics/universal-declaration-of-human-rights
+* http://www.who.int/hhr/en/
+* http://www.who.int/mediacentre/factsheets/fs323/en/
+
 
 ### Sit Less
 
