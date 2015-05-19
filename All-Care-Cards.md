@@ -3,49 +3,49 @@ All of the Health Care Cards
 1. Move More
 1. Eat Food. Not Too Much. Mostly Plants.
 1. Drink Water
-# Exercise is Medicine
-# Get More Sleep
-# Wash Your Hands
-# Don't Rush the Brush
-# Better Safe Than Sorry
-# Examine Yourself
-# Quit Smoking
-# Take Your Meds on Time
-# Have More Sex
-# Wrap It Before You Tap It
-# Take Baby Steps
-# Meditate and Prosper
-# Do What Makes You Happy
-# Bring The Exam Room to Me
-# Live Your Self-Care Plan (formerly 'Live Your Care Plan')
-# Know Your Numbers
-# Give Me My Data
-# Keep Good Records
-# The Doctor is in Your Pocket
-# Tell Them it was Great (formerly 'Bang the Drum')
-# Tell Someone
-# Talk About Death
-# Who is Your Wingman?
-# Let Patients Help
-# Medicare for All
-# Start Now
-# Donate your Data to Science
-# Know Your Care Team
-# Avoid Sunburns
-# Food is Medicine
-# Meet your Eats
-# Get Your Flu Shot
-# Vaccinate Your Child
-# Smile
-# Healthcare is a Human Right
-# Sit Less
-# Skip the Salt
-# Slow Down
-# Know Your Diabetes Plan
-# Manage Your Blood Pressure
-# Manage Your Weight
-# Control Your Cholesterol
-# Check Your Blood Pressure
-# Check Your Blood Sugar
-# Drink Less
-# INDEX CARD
+1. Exercise is Medicine
+1. Get More Sleep
+1. Wash Your Hands
+1. Don't Rush the Brush
+1. Better Safe Than Sorry
+1. Examine Yourself
+1. Quit Smoking
+1. Take Your Meds on Time
+1. Have More Sex
+1. Wrap It Before You Tap It
+1. Take Baby Steps
+1. Meditate and Prosper
+1. Do What Makes You Happy
+1. Bring The Exam Room to Me
+1. Live Your Self-Care Plan (formerly 'Live Your Care Plan')
+1. Know Your Numbers
+1. Give Me My Data
+1. Keep Good Records
+1. The Doctor is in Your Pocket
+1. Tell Them it was Great (formerly 'Bang the Drum')
+1. Tell Someone
+1. Talk About Death
+1. Who is Your Wingman?
+1. Let Patients Help
+1. Medicare for All
+1. Start Now
+1. Donate your Data to Science
+1. Know Your Care Team
+1. Avoid Sunburns
+1. Food is Medicine
+1. Meet your Eats
+1. Get Your Flu Shot
+1. Vaccinate Your Child
+1. Smile
+1. Healthcare is a Human Right
+1. Sit Less
+1. Skip the Salt
+1. Slow Down
+1. Know Your Diabetes Plan
+1. Manage Your Blood Pressure
+1. Manage Your Weight
+1. Control Your Cholesterol
+1. Check Your Blood Pressure
+1. Check Your Blood Sugar
+1. Drink Less
+1. INDEX CARD
