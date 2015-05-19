@@ -1,8 +1,8 @@
 All of the Health Care Cards
 
-# Move More
-# Eat Food. Not Too Much. Mostly Plants.
-# Drink Water
+1. Move More
+1. Eat Food. Not Too Much. Mostly Plants.
+1. Drink Water
 # Exercise is Medicine
 # Get More Sleep
 # Wash Your Hands
