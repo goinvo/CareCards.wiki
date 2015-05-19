@@ -1,4 +1,4 @@
-Upcoming Health Axioms cards (v2 of the deck on Kickstarter by Jul.2014, shipped by Nov.15):
+Upcoming Health Care Cards (v2 of the deck on Kickstarter by Jul.2014, shipped by Nov.15):
 
 1. **Donate your Data to Science**
 1. **Know Your Care Team**
