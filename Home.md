@@ -17,11 +17,11 @@ Additional care cards for Hallmark Clinic:
 * Know Your Self-Care Plan
 * Know Your Diabetes Plan
 * Manage Your Blood Pressure
+* Manage Your Weight
 * Control Your Cholesterol
-* Drink Less
 * Check Your Blood Pressure
 * Check Your Blood Sugar
-* Manage Your Weight
+* Drink Less
 
 Future card concepts include:
 
