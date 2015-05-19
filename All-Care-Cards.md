@@ -17,7 +17,7 @@ All of the Health Care Cards
 * Meditate and Prosper
 * Do What Makes You Happy
 * Bring The Exam Room to Me
-* Live Your Care Plan
+* Live Your Self-Care Plan (formerly 'Live Your Care Plan')
 * Know Your Numbers
 * Give Me My Data
 * Keep Good Records
@@ -41,7 +41,6 @@ All of the Health Care Cards
 * Sit Less
 * Skip the Salt
 * Slow Down
-* Know Your Self-Care Plan
 * Know Your Diabetes Plan
 * Manage Your Blood Pressure
 * Manage Your Weight
