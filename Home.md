@@ -260,10 +260,67 @@ http://www.medpagetoday.com/PrimaryCare/ExerciseFitness/49613
 
 Illustration: 
 
+When you consume more salt than your body needs, sodium builds up in your blood. This causes your body to hold water, increasing your blood volume and pressure. Chronic high blood pressure can lead to heart disease, stroke, kidney disease, and congestive heart failure. 
+
+The recommended limit for sodium is less than 2,300 mg/day and 1,500 mg/day if you are over age 51. Certain genetically based characteristics can make some people especially sensitive to sodium, as well. 
+
+One teaspoon of table salt contains 2,325 mg of sodium! To avoid hidden salt in your diet, try these tips:
+Buy fresh ingredients without added salt.
+Avoid canned, frozen, and other processed foods.
+Avoid spice blends, dressings, and sauces with added salt.
+Look for “low sodium” or “no salt added” products.
+Learn to read nutrition information labels on packaged foods.
+
+
 
 ### Slow Down
 
 Illustration: https://www.flickr.com/photos/juhansonin/16155448320/
+
+### Control Your Cholesterol
+
+High cholesterol increases your risk for developing heart disease atherosclerosis, and stroke. Good health depends on keeping your HDL and LDL at the right levels.
+
+Know your numbers: 
+* LDL below 130 mg/dL.
+* HDL above 35 mg/dL.
+* Combined cholesterol below 200 mg/dL.
+
+If you are overweight, losing even 5 to 10 percent of your body weight can lower your cholesterol levels.
+Exercise for 30 minutes most days of the week. Regular exercise can increase HDL and reduce LDL. 
+Eat heart-healthy foods. Avoid saturated and trans fats and choose foods high in omega-3s. Stock up on whole grains, veggies, and fruit.
+
+You can inherit high cholesterol. Know your family history for high cholesterol, early heart disease, and high blood pressure.
+
+### Manage Your Blood Pressure
+
+High blood pressure is a chronic condition, but with lifestyle changes and, when necessary, medication, you can keep your heart healthy. 
+
+Eat Good Food—Limit your sodium intake to no more than 1,500 mg per day. Avoid saturated fats, and eat plenty of fresh fruits and vegetables. If you are overweight, losing even 3% to 5% of your weight can reduce the workload on your heart.
+
+Work That Body — Take brisk 10-minute walk, 3 times a day, 5 days a week.
+
+Breathe Clean Air — Don’t smoke, and limit your alcohol consumption.
+
+Take Care of You — Stress can make you skip meals, drink too much, or forget regular exercise. Avoid overloading your schedule and take time to relax and nurture your relationships.
+
+### Drink Less
+
+Illustration: 
+
+If you drink alcohol, the key is moderation. For women of all ages and men age 65 and older, this means one drink a day. For men under age 65, no more than two drinks a day.
+
+Heavy drinking and even sporadic binge drinking increases your risk of many serious health problems including cancer, pancreatitis, liver disease, high blood pressure, stroke, heart damage, accidental death, and suicide.
+
+Moderate alcohol consumption may have some health benefits such as lowering your risk of ischemic stroke or developing heart disease. But you can mitigate such risks through other, healthier behavior, so there is no reason to start drinking if you don’t normally do so.
+
+Try these tips to curb your alcohol intake:
+* Use a smaller glass
+* Substitute flavored seltzer or juice
+* Avoid drinks with ambiguous amounts of alcohol like punch and cocktails
+* Check alcohol content and choose the lighter option
+* Choose activities that don’t involve drinking
+ 
 
 
 ***
