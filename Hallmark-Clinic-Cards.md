@@ -1,4 +1,4 @@
-Additional care cards for Hallmark Clinic:
+Special Care Cards for Hallmark Clinic:
 * Know Your Self-Care Plan
 * Know Your Diabetes Plan
 * Manage Your Blood Pressure
