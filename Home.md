@@ -1,7 +1,7 @@
 Upcoming Health Care Cards (v2 of the deck on Kickstarter by Jul.2014, shipped by Nov.15):
 
-1. **Donate your Data to Science**
 1. **Know Your Care Team**
+1. **Donate your Data to Science**
 1. **Avoid Sunburns**
 1. **Food is Medicine**
 1. **Meet your Eats**
@@ -271,8 +271,6 @@ Avoid canned, frozen, and other processed foods.
 Avoid spice blends, dressings, and sauces with added salt.
 Look for “low sodium” or “no salt added” products.
 Learn to read nutrition information labels on packaged foods.
-
-
 
 ### Slow Down
 
