@@ -1,12 +1,12 @@
 Special Care Cards for Hallmark Clinic:
-* Know Your Self-Care Plan
-* Know Your Diabetes Plan
-* Manage Your Blood Pressure
-* Manage Your Weight
 * Control Your Cholesterol
-* Check Your Blood Pressure
+* Know Your Diabetes Plan
 * Check Your Blood Sugar
+* Manage Your Blood Pressure
+* Check Your Blood Pressure
+* Manage Your Weight
 * Drink Less
+* Know Your Self-Care Plan
 
 
 ### Control Your Cholesterol
@@ -25,50 +25,6 @@ Exercise for 30 minutes most days of the week. Regular exercise can increase HDL
 Eat heart-healthy foods. Avoid saturated and trans fats and choose foods high in omega-3s. Stock up on whole grains, veggies, and fruit.
 
 You can inherit high cholesterol. Know your family history for high cholesterol, early heart disease, and high blood pressure.
-
-### Manage Your Blood Pressure
-
-High blood pressure is a chronic condition, but with lifestyle changes and, when necessary, medication, you can keep your heart healthy. 
-
-Eat Good Food—Limit your sodium intake to no more than 1,500 mg per day. Avoid saturated fats, and eat plenty of fresh fruits and vegetables. If you are overweight, losing even 3% to 5% of your weight can reduce the workload on your heart.
-
-Work That Body — Take brisk 10-minute walk, 3 times a day, 5 days a week.
-
-Breathe Clean Air — Don’t smoke, and limit your alcohol consumption.
-
-Take Care of You — Stress can make you skip meals, drink too much, or forget regular exercise. Avoid overloading your schedule and take time to relax and nurture your relationships.
-
-### Check Your Blood Pressure
-
-Illustration:
-
-Keeping a log of your blood pressure readings gives your care team an accurate view of how your treatment is working. It can also reduce the risk of false readings during visits.
-
-When checking your blood pressure at home, keep these tips in mind:
-Relax—no cigarettes, caffeine, or exercise 30 minutes before.
-Sit with your back supported, arm flat on a surface, and feet on the floor.
-Take multiple readings—two or three—with a minute in between.
-Measure at the same time every day.
-Record the reading, date, and time and share it with your doctor.
-If your systolic pressure (top number) is 180+ or diastolic pressure (bottom number) is 110+, go to a hospital.
-
-### Check Your Blood Sugar
-
-Illustration: 
-
-If you are diabetic, keeping track of your blood glucose (blood “sugar”) level is an essential part of your care plan. Talk with your doctor about your target levels and what to do if your glucose level is too high or too low. A diabetes educator can explain the tools, techniques, recording methods, and how to interpret your numbers.
-
-Blood glucose levels can be affected by food, medicine, and activity. In addition to following your regular tracking schedule, check your blood if you experience any of these symptoms of low blood sugar:
-* Hunger
-* Trembling
-* Sweating, light-headedness
-* Sleepiness
-* Anxiety or confusion
-
-Keep a record of your blood glucose numbers, the time of day, and any other relevant information to share with your care team.
-
-Sources:
-* http://www.diabetes.org/living-with-diabetes/treatment-and-care/blood-glucose-control/checking-your-blood-glucose.html?referrer=https://www.google.com/
 
 ### Know Your Diabetes Plan
 
@@ -99,6 +55,52 @@ Sources:
 * http://ndep.nih.gov/publications/publicationdetail.aspx?pubid=127
 * http://www.apa.org/helpcenter/diabetes.aspx
 * above link deals with psychological aspects, nice difference from simple medical advice.
+
+### Check Your Blood Sugar
+
+Illustration: 
+
+If you are diabetic, keeping track of your blood glucose (blood “sugar”) level is an essential part of your care plan. Talk with your doctor about your target levels and what to do if your glucose level is too high or too low. A diabetes educator can explain the tools, techniques, recording methods, and how to interpret your numbers.
+
+Blood glucose levels can be affected by food, medicine, and activity. In addition to following your regular tracking schedule, check your blood if you experience any of these symptoms of low blood sugar:
+* Hunger
+* Trembling
+* Sweating, light-headedness
+* Sleepiness
+* Anxiety or confusion
+
+Keep a record of your blood glucose numbers, the time of day, and any other relevant information to share with your care team.
+
+Sources:
+* http://www.diabetes.org/living-with-diabetes/treatment-and-care/blood-glucose-control/checking-your-blood-glucose.html?referrer=https://www.google.com/
+
+
+### Manage Your Blood Pressure
+
+High blood pressure is a chronic condition, but with lifestyle changes and, when necessary, medication, you can keep your heart healthy. 
+
+Eat Good Food—Limit your sodium intake to no more than 1,500 mg per day. Avoid saturated fats, and eat plenty of fresh fruits and vegetables. If you are overweight, losing even 3% to 5% of your weight can reduce the workload on your heart.
+
+Work That Body — Take brisk 10-minute walk, 3 times a day, 5 days a week.
+
+Breathe Clean Air — Don’t smoke, and limit your alcohol consumption.
+
+Take Care of You — Stress can make you skip meals, drink too much, or forget regular exercise. Avoid overloading your schedule and take time to relax and nurture your relationships.
+
+### Check Your Blood Pressure
+
+Illustration:
+
+Keeping a log of your blood pressure readings gives your care team an accurate view of how your treatment is working. It can also reduce the risk of false readings during visits.
+
+When checking your blood pressure at home, keep these tips in mind:
+Relax—no cigarettes, caffeine, or exercise 30 minutes before.
+Sit with your back supported, arm flat on a surface, and feet on the floor.
+Take multiple readings—two or three—with a minute in between.
+Measure at the same time every day.
+Record the reading, date, and time and share it with your doctor.
+If your systolic pressure (top number) is 180+ or diastolic pressure (bottom number) is 110+, go to a hospital.
+
 
 ### Manage Your Weight
 
@@ -132,5 +134,12 @@ Try these tips to curb your alcohol intake:
 * Avoid drinks with ambiguous amounts of alcohol like punch and cocktails
 * Check alcohol content and choose the lighter option
 * Choose activities that don’t involve drinking
- 
 
+### Know Your Self-Care Plan
+
+Your care plan is an agreement between you and your caregivers. It’s important to establish, write down, and discuss your goals for good health. 
+
+Many different parts of your life affect your general health. Setting goals for exercise, nutrition, sleep, stress management, and other factors is a powerful way to collaborate with your care team to live your healthiest life.
+
+Once you’ve set your goals and know what steps to take, plan a review with your caregivers. Your unique care plan is a living document that should be evaluated and updated periodically.
+ 
