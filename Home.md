@@ -2,7 +2,7 @@ Upcoming Health Care Cards (v2 of the deck on Kickstarter by Jul.2014, shipped b
 
 1. **Know Your Care Team**
 1. **Donate your Data to Science**
-1. **Avoid Sunburns**
+1. **Avoid Sunburn**
 1. **Food is Medicine**
 1. **Meet your Eats**
 1. **Get Your Flu Shot**
@@ -85,7 +85,7 @@ Sources:
 * http://humanfoodproject.com/americangut/ -- cool, you can participate!!
 * http://microbio.me/AmericanGut/static/img/mod1_main.pdf
 
-### Avoid Sunburns
+### Avoid Sunburn
 
 Illustration: https://www.flickr.com/photos/juhansonin/14083816513/
 
