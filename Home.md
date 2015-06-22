@@ -12,6 +12,7 @@ Upcoming Health Care Cards (v2 of the deck on Kickstarter by Jul.2014, shipped b
 1. **Sit Less**
 1. **Skip the Salt**
 1. **Slow Down**
+1. **[Control Your Cholesterol](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards#control-your-cholesterol)**
 
 Additional care cards for Hallmark Clinic:
 * Know Your Self-Care Plan
