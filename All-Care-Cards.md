@@ -31,7 +31,7 @@ All of the Health Care Cards
 1. Start Now
 1. Donate your Data to Science
 1. Know Your Care Team
-1. Avoid Sunburns
+1. Avoid Sunburn
 1. Food is Medicine
 1. Meet your Eats
 1. Get Your Flu Shot
