@@ -41,11 +41,15 @@ All of the Health Care Cards
 1. Sit Less
 1. Skip the Salt
 1. Slow Down
+1. Drink Less
+1. Sugar Kills
+1. INDEX CARD
+
+... Hallmark Clinic-specific ...
+
 1. Know Your Diabetes Plan
 1. Manage Your Blood Pressure
 1. Manage Your Weight
 1. Control Your Cholesterol
 1. Check Your Blood Pressure
 1. Check Your Blood Sugar
-1. Drink Less
-1. INDEX CARD
