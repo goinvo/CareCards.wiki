@@ -14,6 +14,7 @@ Upcoming Health Care Cards (v2 of the deck on Kickstarter by Jul.2014, shipped b
 1. **Slow Down**
 1. **[Control Your Cholesterol](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards#control-your-cholesterol)**
 1. **[Drink Less](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards#drink-less)**
+1. Sugar Kills (in concept phase)
 
 Additional care cards for [Hallmark Clinic](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards):
 * Know Your Self-Care Plan
