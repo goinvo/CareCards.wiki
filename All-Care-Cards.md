@@ -32,7 +32,6 @@ All of the Health Care Cards
 1. Know the Cost
 1. Medicare for All
 1. Start Now
-
 1. Donate your Data to Science
 1. Know Your Care Team
 1. Avoid Sunburn
