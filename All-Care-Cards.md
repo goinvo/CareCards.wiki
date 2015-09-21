@@ -27,8 +27,12 @@ All of the Health Care Cards
 1. Talk About Death
 1. Who is Your Wingman?
 1. Let Patients Help
+1. Nurses Save
+1. Doctor as Your Life Coach
+1. Know the Cost
 1. Medicare for All
 1. Start Now
+
 1. Donate your Data to Science
 1. Know Your Care Team
 1. Avoid Sunburn
@@ -41,8 +45,9 @@ All of the Health Care Cards
 1. Sit Less
 1. Skip the Salt
 1. Slow Down
-1. Drink Less
-1. Sugar Kills
+1. Control Your Cholesterol
+1. Drink Less (card in progress)
+1. Sugar Kills (card in progress)
 1. INDEX CARD
 
 ... Hallmark Clinic-specific ...
