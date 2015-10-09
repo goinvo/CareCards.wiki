@@ -1,0 +1,71 @@
+**Change the System**
+* Know the Cost
+* Bring the Exam Room to Me
+* Give Me My Data
+* Let Patients Help
+* Nurses Save
+* Donate Your Data to Science
+* Healthcare is a Human Right
+* The Doctor is in Your Pocket
+* Speak Up
+* Medicare for All
+
+**Pre-Type 2**
+* Eat Food. Not too Much. Mostly Plants.
+* Exercise is Medicine
+* Take Your Meds On Time
+* Drink Water
+* Manage Your Weight
+* Sugar Kills
+* Check Your Blood Sugar
+* Know Your Numbers
+* Quit Smoking
+* Drink Less Alcohol
+
+**High Blood Pressure**
+* Get More Sleep
+* Drink Water
+* Skip the Salt
+* Eat Food. Not too Much. Mostly Plants.
+* Quit Smoking
+* Check Your Blood Pressure
+* Drink Less Alcohol
+* Mediate and Prosper
+* Move More
+* Take Your Meds on Time
+
+**High Cholesterol**
+* Take Your Meds on Time
+* Move More
+* Know Your Numbers
+* Eat Food. Not too Much. Mostly Plants.
+* Drink Water
+* Manage Your Weight
+* Sit Less
+* Drink Less Alcohol
+* Mediate and Prosper 
+* Quit Smoking
+
+**Pre-Operation**
+* Move More
+* Eat Food. Not too Much. Mostly Plants.
+* Drink Water
+* Who’s Your Wingman?
+* Know Your Care Team
+* Get More Sleep
+* Ask Questions
+* Take Your Meds on Time
+* Examine Yourself
+* Do What Makes You Happy
+
+**State of Mind**
+* Take Baby Steps
+* Get More Sleep
+* Exercise is Medicine
+* Eat Food. Not too Much. Mostly Plants.
+* Take Your Meds on Time
+* Who’s Your Wingman
+* Do What Makes You Happy
+* Tell Someone
+* Meditate and Prosper
+* Slow Down
