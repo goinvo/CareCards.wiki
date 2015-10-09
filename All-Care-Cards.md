@@ -45,11 +45,11 @@ All of the Health Care Cards
 1. Skip the Salt
 1. Slow Down
 1. Control Your Cholesterol
-1. Drink Less (card in progress)
-1. Sugar Kills (cip)
-1. Ask Questions (cip)
+1. Drink Less (in progress)
+1. Sugar Kills (in progress)
+1. Ask Questions (in progress)
 1. Care Cards - front of pack(s)
-1. Pin it. Give it. Live it. - back of pack(s)
+1. Pin it. Give it. Live it. - back of pack(s) (in progress)
 
 ... Hallmark Clinic-specific ...
 
