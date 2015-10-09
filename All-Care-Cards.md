@@ -46,8 +46,9 @@ All of the Health Care Cards
 1. Slow Down
 1. Control Your Cholesterol
 1. Drink Less (card in progress)
-1. Sugar Kills (card in progress)
-1. INDEX CARD
+1. Sugar Kills (cip)
+1. Ask Questions (cip)
+1. INDEX
 
 ... Hallmark Clinic-specific ...
 
