@@ -1,14 +1,4 @@
-**Change the System**
-* Know the Cost
-* Bring the Exam Room to Me
-* Give Me My Data
-* Let Patients Help
-* Nurses Save
-* Donate Your Data to Science
-* Healthcare is a Human Right
-* The Doctor is in Your Pocket
-* Speak Up
-* Medicare for All
+Care Packs (sets of 10 cards for particular conditions, action plans)
 
 **Pre-Type 2**
 * Eat Food. Not too Much. Mostly Plants.
@@ -69,3 +59,15 @@
 * Tell Someone
 * Meditate and Prosper
 * Slow Down
+
+**Change the System**
+* Know the Cost
+* Bring the Exam Room to Me
+* Give Me My Data
+* Let Patients Help
+* Nurses Save
+* Donate Your Data to Science
+* Healthcare is a Human Right
+* The Doctor is in Your Pocket
+* Speak Up
+* Medicare for All
