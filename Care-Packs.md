@@ -1,6 +1,6 @@
 Care Packs (sets of 10 cards for particular conditions, action plans)
 
-**Pre-Type 2**
+**Pre-Type 2 Diabetes**
 * Eat Food. Not too Much. Mostly Plants.
 * Exercise is Medicine
 * Take Your Meds On Time
@@ -48,7 +48,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Examine Yourself
 * Do What Makes You Happy
 
-**State of Mind**
+**State of Mind** (depression)
 * Take Baby Steps
 * Get More Sleep
 * Exercise is Medicine
