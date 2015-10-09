@@ -48,7 +48,8 @@ All of the Health Care Cards
 1. Drink Less (card in progress)
 1. Sugar Kills (cip)
 1. Ask Questions (cip)
-1. INDEX
+1. Care Cards - front of pack(s)
+1. Pin it. Give it. Live it. - back of pack(s)
 
 ... Hallmark Clinic-specific ...
 
