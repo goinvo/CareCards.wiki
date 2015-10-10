@@ -32,7 +32,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Drink Water
 * Manage Your Weight
 * Sit Less
-* Drink Less Alcohol
+* Drink Less
 * Mediate and Prosper 
 * Quit Smoking
 
@@ -71,3 +71,16 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * The Doctor is in Your Pocket
 * Speak Up
 * Medicare for All
+
+**Eat Better**
+* Eat Food. Not too Much. Mostly Plants.
+* Food is Medicine
+* Drink Water
+* Sugar Kills
+* Drink Less
+* Take Baby Steps
+* Eat Less Meat
+* Meet Your Eats
+* Slow Down
+* Skip the Salt
+
