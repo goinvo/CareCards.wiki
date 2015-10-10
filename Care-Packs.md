@@ -95,3 +95,15 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Get Your Flu Shot
 * Slow Down
 * Tell Someone
+
+**Smart Start** (pre-teen and up starter pack)
+* Move More
+* Eat Food. Not Too Much. Mostly Plants.
+* Drink Water
+* Don't Rush the Brush
+* Smile
+* Avoid Sunburn
+* Sugar Kills
+* Ask Questions
+* Food is Medicine
+* Tell Someone
