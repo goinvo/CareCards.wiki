@@ -78,9 +78,10 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Drink Water
 * Sugar Kills
 * Drink Less
-* Take Baby Steps
+* Skip the Salt
 * Eat Less Meat
 * Meet Your Eats
+* Take Baby Steps
 * Slow Down
-* Skip the Salt
+
 
