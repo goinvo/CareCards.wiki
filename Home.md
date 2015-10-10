@@ -15,7 +15,8 @@ Upcoming Health Care Cards (printed by Jan.16):
 1. **[Control Your Cholesterol](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards#control-your-cholesterol)**
 1. **[Drink Less](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards#drink-less)**
 1. Sugar Kills (in progress)
-1. Ask Questions
+1. Ask Questions (in progress)
+1. Eat Less Meat (in progress)
 
 Additional care cards for [Hallmark Clinic](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards):
 * Know Your Self-Care Plan
@@ -31,8 +32,6 @@ Future card concepts include:
 
 1. Wipe from Front to Back
 1. Share Decisions
-1. Eat Less Meat
-1. Ask Questions
 1. Cover Your Cough
 1. Plan Your Death
 1. Pick a Pet (draft art, https://www.flickr.com/photos/juhansonin/13335169294/)
@@ -41,6 +40,7 @@ Future card concepts include:
 
 and topics on:
 
+1. Environmental Health
 1. Ebola/Contagion Plans
 1. Engage Your Colleagues (Online support communities like Smart Patients)
 1. Elder care w/Pneumonia, Shingles, Living alone
@@ -202,7 +202,7 @@ Sources:
 * http://www.vaccines.gov/basics/protection/
 
 
-### Smile More
+### Smile
 
 Illustration: https://www.flickr.com/photos/juhansonin/13335169294/
 
