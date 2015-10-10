@@ -84,4 +84,14 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Take Baby Steps
 * Slow Down
 
-
+**Slow Down** (quick hits for the fast paced lives of execs)
+* Get More Sleep
+* Have More Sex
+* Meditate and Prosper
+* Do What Makes You Happy
+* Bring the Exam Room to Me
+* Know Your Numbers
+* Examine Yourself
+* Get Your Flu Shot
+* Slow Down
+* Tell Someone
