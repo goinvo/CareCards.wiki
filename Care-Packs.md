@@ -96,7 +96,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Slow Down
 * Tell Someone
 
-**Smart Start** (pre-teen and up starter pack)
+**Smart Start** (pre-teen)
 * Move More
 * Eat Food. Not Too Much. Mostly Plants.
 * Drink Water
@@ -105,5 +105,17 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Avoid Sunburn
 * Sugar Kills
 * Ask Questions
-* Food is Medicine
+* Wash Your Hands
+* Tell Someone
+
+**You Know It** (teenager)
+* Move More
+* Eat Food. Not Too Much. Mostly Plants.
+* Drink Water
+* Smile
+* Avoid Sunburn
+* Sugar Kills
+* Ask Questions
+* Wrap it Before You Tap it
+* Do What Makes You Happy
 * Tell Someone
