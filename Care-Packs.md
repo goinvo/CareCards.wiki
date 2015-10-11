@@ -72,7 +72,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Speak Up
 * Medicare for All
 
-**Eat Better**
+**Eat Better** (nutrition)
 * Eat Food. Not too Much. Mostly Plants.
 * Food is Medicine
 * Drink Water
