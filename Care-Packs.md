@@ -36,7 +36,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Mediate and Prosper 
 * Quit Smoking
 
-**Pre-Operation**
+**Pre/Post-Operation**
 * Move More
 * Eat Food. Not too Much. Mostly Plants.
 * Drink Water
