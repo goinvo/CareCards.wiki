@@ -139,5 +139,5 @@ Each set consists of
 
 
 **Build-a-Pack**
-* All 48 care cards
+* All 50 care cards
 * 10 make-your-own blanks
