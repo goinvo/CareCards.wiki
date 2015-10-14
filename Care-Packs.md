@@ -121,3 +121,18 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Tell Someone
 
 **Nuggets** for new parents
+* Keep Good Records
+* Vaccinate Your Child
+* Get Your Flu Shot
+* Better Safe Than Sorry
+* Drink Water
+* Don't Rush the Brush
+* Tell Someone
+* Tell Them it was Great
+* Food is Medicine
+* Start Now
+
+
+**Build-a-Pack**
+* All 48 care cards
+* 10 make-your-own blanks
