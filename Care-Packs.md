@@ -1,6 +1,6 @@
 Care Packs (sets of 10 cards for particular conditions, action plans)
 
-**Pre-Type 2 Diabetes**
+**Diabetes** for Pre-Type 2
 * Eat Food. Not too Much. Mostly Plants.
 * Exercise is Medicine
 * Take Your Meds On Time
@@ -12,7 +12,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Quit Smoking
 * Drink Less Alcohol
 
-**High Blood Pressure**
+**Blood Pressure** for High Blood Pressure
 * Get More Sleep
 * Drink Water
 * Skip the Salt
@@ -24,7 +24,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Move More
 * Take Your Meds on Time
 
-**High Cholesterol**
+**Cholesterol**
 * Take Your Meds on Time
 * Move More
 * Know Your Numbers
@@ -36,7 +36,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Mediate and Prosper 
 * Quit Smoking
 
-**Pre/Post-Operation**
+**Surgery** for pre/post-operation
 * Move More
 * Eat Food. Not too Much. Mostly Plants.
 * Drink Water
@@ -48,7 +48,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Examine Yourself
 * Do What Makes You Happy
 
-**State of Mind** (depression)
+**Zen** for mental health
 * Take Baby Steps
 * Get More Sleep
 * Exercise is Medicine
@@ -60,7 +60,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Meditate and Prosper
 * Slow Down
 
-**Change the System**
+**Change** for having impact on the healthcare system
 * Know the Cost
 * Bring the Exam Room to Me
 * Give Me My Data
@@ -72,7 +72,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Speak Up
 * Medicare for All
 
-**Eat Better** (nutrition)
+**Eat** for nutrition
 * Eat Food. Not too Much. Mostly Plants.
 * Food is Medicine
 * Drink Water
@@ -84,7 +84,7 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Take Baby Steps
 * Slow Down
 
-**Slow Down** (quick hits for the fast paced lives of execs)
+**Slow Down** (stress pack, quick hits for the fast paced lives of execs)
 * Get More Sleep
 * Have More Sex
 * Meditate and Prosper
@@ -119,3 +119,5 @@ Care Packs (sets of 10 cards for particular conditions, action plans)
 * Wrap it Before You Tap it
 * Do What Makes You Happy
 * Tell Someone
+
+**Nuggets** for new parents
