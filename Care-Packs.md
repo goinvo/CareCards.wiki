@@ -89,7 +89,7 @@ Each set consists of
 * Take Baby Steps
 * Slow Down
 
-**Slow Down** (stress pack, quick hits for the fast paced lives of execs)
+**Slow Down** for de-stressing
 * Get More Sleep
 * Have More Sex
 * Meditate and Prosper
@@ -101,7 +101,7 @@ Each set consists of
 * Slow Down
 * Tell Someone
 
-**Smart Start** (pre-teen)
+**Smart Start** for pre-teens
 * Move More
 * Eat Food. Not Too Much. Mostly Plants.
 * Drink Water
@@ -113,7 +113,7 @@ Each set consists of
 * Wash Your Hands
 * Tell Someone
 
-**You Know It** (teenager)
+**You Know It** for teenagers
 * Move More
 * Eat Food. Not Too Much. Mostly Plants.
 * Drink Water
