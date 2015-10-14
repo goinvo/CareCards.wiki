@@ -48,14 +48,6 @@ All of the Health Care Cards
 1. Drink Less (in progress)
 1. Sugar Kills (in progress)
 1. Ask Questions (in progress)
+1. Speak Up (in progress)
 1. Care Cards - front of pack(s)
 1. Pin it. Give it. Live it. - back of pack(s) (in progress)
-
-... Hallmark Clinic-specific ...
-
-1. Know Your Diabetes Plan
-1. Manage Your Blood Pressure
-1. Manage Your Weight
-1. Control Your Cholesterol
-1. Check Your Blood Pressure
-1. Check Your Blood Sugar
