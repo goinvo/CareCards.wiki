@@ -9,7 +9,7 @@ New Health Care Cards (printed by Feb.16):
 1. **Vaccinate Your Child**
 1. **Smile**
 1. **Healthcare is a Human Right**
-1. **Sit Less**
+1. **Sit Less Alcohol**
 1. **Skip the Salt**
 1. **Slow Down**
 1. **[Control Your Cholesterol](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards#control-your-cholesterol)**
@@ -23,13 +23,13 @@ New Health Care Cards (printed by Feb.16):
 * **Blood Pressure**
 * **Cholesterol**
 * **Surgery** (pre and post-op)
-* **Zen** (mental health)
+* **Depression** (mental health)
 * **Change** (for having an impact on the healthcare system)
 * **Eat** (nutrition)
-* **Slow Down** (stress pack)
-* **Smart Start** (pre-teen)
-* **Freedom** (teenager)
-* **Nuggets** (for new parents)
+* **Zen** (stress pack)
+* **Tween** (pre-teen)
+* **Teen** (teenager)
+* **Baby** (for new parents)
 * **Build-a-Pack** (all cards w/10 make-your-own blanks)
 
 
