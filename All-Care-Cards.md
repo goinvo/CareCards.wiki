@@ -45,8 +45,10 @@ All of the Health Care Cards
 1. Skip the Salt
 1. Slow Down
 1. Control Your Cholesterol
-1. Drink Less (in progress)
-1. Sugar Kills (in progress)
+1. Control Your Blood Pressure
+1. Control Your Weight
+1. Shrink the Drink (in progress)
+1. Sugar Kills (text in progress)
 1. Ask Questions (in progress)
 1. Speak Up (in progress)
 1. Care Cards - front of pack(s)
