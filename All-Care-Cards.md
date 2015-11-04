@@ -47,6 +47,7 @@ All of the Health Care Cards
 1. Control Your Cholesterol
 1. Control Your Blood Pressure
 1. Control Your Weight
+1. Check Your Blood Sugar
 1. Shrink the Drink (in progress)
 1. Sugar Kills (text in progress)
 1. Ask Questions (in progress)
