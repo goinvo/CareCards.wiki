@@ -55,7 +55,7 @@ Each set consists of
 * Examine Yourself
 * Do What Makes You Happy
 
-**Zen** for mental health
+**Balance** for mental health
 * Take Baby Steps
 * Get More Sleep
 * Exercise is Medicine
@@ -91,7 +91,7 @@ Each set consists of
 * Take Baby Steps
 * Slow Down
 
-**Slow Down** for de-stressing
+**Zen** for de-stressing
 * Get More Sleep
 * Have More Sex
 * Meditate and Prosper
@@ -103,7 +103,7 @@ Each set consists of
 * Slow Down
 * Tell Someone
 
-**Smart Start** for pre-teens
+**Kids** for pre-teens
 * Move More
 * Eat Food. Not Too Much. Mostly Plants.
 * Drink Water
@@ -115,7 +115,7 @@ Each set consists of
 * Wash Your Hands
 * Tell Someone
 
-**You Know It** for teenagers
+**Teens** for teenagers
 * Move More
 * Eat Food. Not Too Much. Mostly Plants.
 * Drink Water
@@ -127,7 +127,7 @@ Each set consists of
 * Do What Makes You Happy
 * Tell Someone
 
-**Nuggets** for new parents
+**New Parents**
 * Keep Good Records
 * Vaccinate Your Child
 * Get Your Flu Shot
