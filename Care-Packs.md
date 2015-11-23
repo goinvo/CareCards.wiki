@@ -55,7 +55,7 @@ Each set consists of
 * Examine Yourself
 * Do What Makes You Happy
 
-**Balance** for mental health
+**Mental Health**
 * Take Baby Steps
 * Get More Sleep
 * Exercise is Medicine
@@ -79,7 +79,7 @@ Each set consists of
 * Speak Up
 * Medicare for All
 
-**Eat** for nutrition
+**Eat Well** for nutrition
 * Eat Food. Not too Much. Mostly Plants.
 * Food is Medicine
 * Drink Water
