@@ -1,4 +1,5 @@
-**Smile More**
+**Smile**
+
 In 1872, Charles Darwin suggested that “even the simulation of an emotion arouses it in our minds.” A century later, the facial feedback hypothesis asserted that muscle feedback from facial expressions helped regulate emotions. A change in the body’s expression of emotion might prompt genuine feeling.
 
 Deliberately turning up the corners of your mouth — smiling — may “trick” the mind and body into a better mood.
@@ -8,6 +9,7 @@ If you’re tired or stressed, prompt yourself to smile. Your face will appear b
 
 
 **Sit Less**
+
 It’s not a new idea: people have known since the 1950s that sitting for long periods of time is not good for your health. Prolonged sitting has been found to slow the body’s metabolism of glucose and significantly cuts the production of enzymes that break down fats in the blood.
 
 But standing all day isn’t good for us, either. It burns a few more calories, but it strains the circulatory system, legs, and feet, and increases the risk of varicose veins. 
@@ -21,6 +23,7 @@ How to find a happy medium at work? Try these tips:
 
 
 **Speak Up**
+
 Physicians have an important role to play in health advocacy for patients and populations. Their voices are needed in the community: as community volunteers, public health and public policy experts, and in other roles that support human well-being. In fact some researchers believe that advocacy competencies should be introduced in medical schools. 
 
 Many doctors still feel there is too much risk in acting publicly. Some are overwhelmed by the administrative demands of healthcare reform. Others are simply burned out.
@@ -29,6 +32,7 @@ Just as patients must learn to advocate for themselves, so do medical practition
 
 
 **Ask Questions**
+
 Being a strong self-advocate is important to your health, even when you aren’t sick. Here are some tips to remember:
 
 * Become an active participant in your own healthcare plan.
@@ -47,6 +51,7 @@ You deserve to be treated with dignity and respect. If you aren’t comfortable 
 
 
 **Sugar Kills**
+
 Sucrose. Fructose. They’re not just about cavities and empty calories any more.
 
 Research suggests that sugar’s negative impact on human health results not only from its caloric value—it’s in how our bodies process sugar, and that is the same whether one is lean or obese. High sugar consumption is closely linked to metabolic syndrome, insulin resistance, diabetes, and several other chronic disorders. 
@@ -57,6 +62,7 @@ Talk to your care team. Learn to read food labels. Question information sources.
 
 
 **Slow Down**
+
 Rushing produces errors. Being distracted when you are with someone prevents deep connection. Hurrying through a meal diminishes your enjoyment of the food and may upset your digestion.
 
 * A human be-ing, not a human do-ing.
@@ -71,6 +77,7 @@ Rushing produces errors. Being distracted when you are with someone prevents dee
 
 
 **Shrink the Drink**
+
 If you drink alcohol, moderation is key. Alcohol overuse can increase your risk for cancer, pancreatitis, liver disease, high blood pressure, stroke, heart damage, accidental death, and suicide.
 
 Try these tips to curb your alcohol intake:
@@ -82,6 +89,7 @@ Choose activities that don’t involve drinking
 
 
 **Check (Manage?) Your Blood Sugar**
+
 If you are diabetic, keeping track of your blood glucose (blood “sugar”) level is an essential part of your care plan. Talk with your doctor about your target levels and what to do if your glucose level is too high or too low. A diabetes educator can explain the tools, techniques, recording methods, and how to interpret your numbers.
 
 Blood glucose levels can be affected by food, medicine, and activity. In addition to following your regular tracking schedule, check your blood if you experience any of these symptoms of low blood sugar:
@@ -96,6 +104,7 @@ Keep a record of your blood glucose numbers, the time of day, and any other rele
 
 
 **Know Your Diabetes Plan**
+
 Staying healthy with diabetes can mean lifestyle changes. Together with your care team, you can create a plan to actively manage your diabetes in the context of your overall health. 
 A diabetes management plan helps remind you to:
 * Check blood sugars
@@ -112,10 +121,8 @@ A diabetes management plan helps remind you to:
 
 You can live a healthy life with diabetes, and your care team is there to guide you.
 
+**Check Your Blood Pressure**
 
-
-
-* Check Your Blood Pressure
 Keeping a log of your blood pressure readings gives your care team an accurate view of how your treatment is working. It can also reduce the risk of false readings during visits.
 
 When checking your blood pressure at home, keep these tips in mind:
@@ -129,6 +136,7 @@ When checking your blood pressure at home, keep these tips in mind:
 
 
 **Manage Your Blood Pressure**
+
 High blood pressure is a chronic condition, but with lifestyle changes and, when necessary, medication, you can keep your heart healthy. 
 * Limit sodium to 1,500 mg/day. 
 * Eat plenty of fresh fruits and vegetables. 
@@ -140,9 +148,8 @@ High blood pressure is a chronic condition, but with lifestyle changes and, when
 * Take time to relax and nurture relationships. 
 
 
-
-
 **Skip the Salt**
+
 When you consume more salt than your body needs, sodium builds up in your blood. This causes your body to hold water, increasing your blood volume and pressure. Chronic high blood pressure can lead to heart disease, stroke, kidney disease, and congestive heart failure. 
 
 The recommended limit for sodium is less than 2,300 mg/day and 1,500 mg/day if you are over age 51. Certain genetically based characteristics can make some people especially sensitive to sodium, as well. 
@@ -155,9 +162,8 @@ One teaspoon of table salt contains 2,325 mg of sodium! To avoid hidden salt in 
 * Learn to read nutrition information labels on packaged foods.
 
 
-
-
 **Manage Your Weight**
+
 In addition to helping you feel your best, a healthy weight helps you to lower your risk for high blood pressure, diabetes, high cholesterol, and more. 
 
 Body Mass Index (BMI) is one measure that you and your medical practitioner can use to determine the healthiest weight range for you. It’s important to know both the top and bottom of your healthy range, since being underweight carries many risks as well, including anemia, fragile bones, and a weakened immune system.
@@ -171,6 +177,7 @@ Try these tips for getting to a healthier weight:
 
 
 **Control Your Cholesterol**
+
 High cholesterol increases your risk for heart disease, atherosclerosis, and stroke. Aim for these healthy cholesterol levels:
 **LDL below 130 mg/dL.**
 **HDL above 35 mg/dL.**
@@ -183,7 +190,8 @@ You can inherit high cholesterol. Know your family history for high cholesterol,
 
 
 
-Know Your Self-Care Plan
+**Know Your Self-Care Plan**
+
 It’s important to establish, write down, and discuss your goals for good health. 
 
 Many different parts of your life affect your general health. To live your healthiest, work with your care team to set goals for exercise, nutrition, sleep, stress management, and other factors.
