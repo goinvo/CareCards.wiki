@@ -179,9 +179,10 @@ Try these tips for getting to a healthier weight:
 **Control Your Cholesterol**
 
 High cholesterol increases your risk for heart disease, atherosclerosis, and stroke. Aim for these healthy cholesterol levels:
-**LDL below 130 mg/dL.**
-**HDL above 35 mg/dL.**
-**Combined cholesterol below 200 mg/dL.**
+* LDL below 130 mg/dL.
+* HDL above 35 mg/dL.
+* Combined cholesterol below 200 mg/dL.
+
 Overweight? Losing even 5–10% of your weight can lower your cholesterol levels.
 Move! Regular exercise can increase HDL and reduce LDL. 
 Avoid saturated and trans fats. Choose whole grains, veggies, fruit, foods high in omega-3s. 
