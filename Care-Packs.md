@@ -79,7 +79,7 @@ Each set consists of
 * Speak Up
 * Medicare for All
 
-**Eat Well** for nutrition
+**Nutrition**
 * Eat Food. Not too Much. Mostly Plants.
 * Food is Medicine
 * Drink Water
@@ -91,7 +91,7 @@ Each set consists of
 * Take Baby Steps
 * Slow Down
 
-**Zen** for de-stressing
+**Zen**
 * Get More Sleep
 * Have More Sex
 * Meditate and Prosper
@@ -141,5 +141,5 @@ Each set consists of
 
 
 **Build-a-Pack**
-* All 50 care cards
-* 10 make-your-own blanks
+* All 52 care cards
+* 6 make-your-own blanks
