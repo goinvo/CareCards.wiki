@@ -1,5 +1,6 @@
 All of the Health Care Cards
 
+1. Intro/Front of Care Cards pack
 1. Move More
 1. Eat Food. Not Too Much. Mostly Plants.
 1. Drink Water
@@ -35,22 +36,23 @@ All of the Health Care Cards
 1. Donate your Data to Science
 1. Know Your Care Team
 1. Avoid Sunburn
+1. Vaccinate Your Child
 1. Food is Medicine
 1. Meet your Eats
 1. Get Your Flu Shot
-1. Vaccinate Your Child
+1. Shrink the Drink
+1. Sugar Kills
+1. Ask Questions
+1. Speak Up
 1. Smile
 1. Healthcare is a Human Right
 1. Sit Less
 1. Skip the Salt
 1. Slow Down
 1. Control Your Cholesterol
-1. Control Your Blood Pressure
-1. Control Your Weight
+1. Manage Your Blood Pressure
+1. Manage Your Weight
 1. Check Your Blood Sugar
-1. Shrink the Drink (in progress)
-1. Sugar Kills (text in progress)
-1. Ask Questions (in progress)
-1. Speak Up (in progress)
-1. Care Cards - front of pack(s)
-1. Pin it. Give it. Live it. - back of pack(s) (in progress)
+1. Know Your Diabetes Plan
+1. Draw Your Own
+1. Pin it. Give it. Live it. - back of pack(s)
