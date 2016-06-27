@@ -1,4 +1,4 @@
-New Health Care Cards (printed by Feb.16):
+New Health Care Cards (printed by Jul.16):
 
 1. **Know Your Care Team**
 1. **Donate your Data to Science**
@@ -14,23 +14,22 @@ New Health Care Cards (printed by Feb.16):
 1. **Slow Down**
 1. **[Control Your Cholesterol](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards#control-your-cholesterol)**
 1. **[Drink Less](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards#drink-less)**
-1. **Sugar Kills** (in progress)
-1. **Ask Questions** (in progress)
-1. **Speak Up** (in progress)
+1. **Sugar Kills**
+1. **Ask Questions**
+1. **Speak Up**
+1. **Eat Less Meat**
 
 [Care Packs](https://github.com/goinvo/CareCards/wiki/Care-Packs), sets of 10 for a single condition or concept:
 * **Diabetes** (for pre-type 2)
 * **Blood Pressure**
 * **Cholesterol**
-* **Surgery** (pre and post-op)
-* **Depression** (mental health)
-* **Change** (for having an impact on the healthcare system)
-* **Eat** (nutrition)
-* **Zen** (stress pack)
-* **Tween** (pre-teen)
-* **Teen** (teenager)
-* **Baby** (for new parents)
+* **Surgery**
+* **Mental Health**
+* **Change**
+* **Nutrition**
+* **Zen**
 * **Build-a-Pack** (all cards w/10 make-your-own blanks)
+
 
 
 Additional care cards for [Hallmark Clinic](https://github.com/goinvo/CareCards/wiki/Hallmark-Clinic-Cards):
@@ -43,8 +42,6 @@ Additional care cards for [Hallmark Clinic](https://github.com/goinvo/CareCards/
 * Check Your Blood Sugar
 
 Future card concepts include:
-
-1. Eat Less Meat (in progress)
 1. Wipe from Front to Back
 1. Share Decisions
 1. Cover Your Cough
