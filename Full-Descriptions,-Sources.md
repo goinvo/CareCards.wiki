@@ -1,3 +1,63 @@
+**Eat food. Not too much. Mostly plants.**
+
+Michael Pollan got it right: real food is better for humans.
+
+The outer aisles of the supermarket are where the healthiest foods are: greens, fruits, poultry, nuts, grains, and dairy. Fill up the cart.
+
+Meals at home and a brownbag lunch at work are more nutritious than eating out.
+
+Research shows that families who eat the evening meal together eat healthier.
+
+Sources:
+* Michael Polan signed off on using that phrase.
+* USDA/Econ Research Services/Is Dietary Knowledge Enough
+* Harvard SPH/Nutrition Source
+
+**Drink Water**
+
+Water is actually a nutrient. Our bodies need it to replace the large amount lost each day to vital functions.
+Fluid needs, like energy needs, increase when we're active or outdoor temperatures are high.
+High-fructose and sugared drinks make us fat and thirsty. Water is the best quencher.
+An 8-ounce glass of water near your bed at night will remind you to start the day with what you cannot live without. Drink up.
+
+Sources:
+* http://www.webmd.com/diet/features/6-reasons-to-drink-water
+* Harvard SPH/Nutrition Source
+
+**Move More**
+
+Our ancestors walked 10,000 steps a day. People who walk or run 30 minutes five times a week live longer.
+An increase in light activity increases fitness, says research, so fidget and putter and do housework.
+Friends who exercise together stick with it longer. Find an exercise buddy and then...run, bicycle, swim, row, hike, ski, or walk.
+Make walking a daily habit and get that step count going up.
+
+Sources:
+* healthywomen.org [get motivated/the workout you won't cancel]
+* NYT Magazine/Single Best Exercise; NYT/Fidgeting to Fitness
+* http://well.blogs.nytimes.com/2013/01/02/the-little-things-add-up-in-fitness/?smid=pl-share
+
+**Exercise is Medicine**
+
+Exercise habits are as important a vital sign as a person's pulse, heart rate, and temperature.
+Doctors should ask about, and write down, their patients' activity level.
+150 minutes per week of moderate activity should be recommended for baseline health benefits.
+Exercise can also be included in a treatment plan: for injury recovery, weight loss, and even some mood disorders.
+
+Sources:
+* http://xnet.kp.org/newscenter/pressreleases/nat/2012/101712_exercise_vital_sign.html
+* http://www.diabetesforecast.org/2013/aug/exercise-boosts-health-from-the-start.html
+
+**Quit Smoking**
+
+The health benefits of quitting smoking begin immediately, within 20 minutes, and continue through your life.
+The use of smoking cessation products and therapies could double or triple the chance of lasting change: try the patch, or a support group.
+When one spouse quits smoking, the other follows.
+
+Sources:
+* American Cancer Society, http://www.cancer.org/healthy/stayawayfromtobacco/guidetoquittingsmoking/guide-to-quitting-smoking-benefits
+* National Cancer Institute, http://www.cancer.gov/cancertopics/factsheet/Tobacco/cessation
+* NYT, http://health.nytimes.com/health/guides/specialtopic/smoking-tips-on-how-to-quit/quitting-smoking.html * http://www.heart.org/HEARTORG/GettingHealthy/QuitSmoking/QuittingSmoking/Smoke-free-Living-Benefits-Milestones_UCM_322711_Article.jsp
+
 **Smile**
 
 In 1872, Charles Darwin suggested that “even the simulation of an emotion arouses it in our minds.” A century later, the facial feedback hypothesis asserted that muscle feedback from facial expressions helped regulate emotions. A change in the body’s expression of emotion might prompt genuine feeling.
